@@ -1,0 +1,12 @@
+{
+  "name": "playwrightcucumber",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "cucumber-js features --require features/steps.js"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^9.0.0",
+    "@playwright/test": "^1.54.2",
+    "playwright": "^1.43.0"
+  }
+}
